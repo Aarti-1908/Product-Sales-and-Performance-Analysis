@@ -1,95 +1,57 @@
 # Product-Sales-and-Performance-Analysis
-About Project
-This project is about analyzing product sales data to find the best-selling products, total sales, and profit. It helps businesses understand which products perform well and which products need improvement.
+## About Project
+This project analyzes product sales data to identify top-selling products, total sales, and profit. It helps businesses understand product performance and make better decisions.
 
-Tools Used
+## Tools Used
+- Excel
+- SQL
+- MySQL
+- Power BI
 
-Excel
+## Project Objectives
+- Identify Top 10 Best-Selling Products.
+- Calculate Total Sales and Profit.
+- Find Most Profitable Products.
+- Analyze Category-Wise Sales.
+- Identify Lowest-Selling Products.
+- Understand Product Performance.
 
-SQL
-
-MySQL
-
-Power BI
-
-Project Objectives
-
-Find the top 10 best-selling products.
-
-Calculate total sales and profit.
-
-Identify the most profitable products.
-
-Compare sales by product category.
-
-Find products with the lowest sales.
-
-Understand product performance.
-
-Dataset Details
-
+## Dataset Details
 The dataset contains:
+- Order ID
+- Order Date
+- Product ID
+- Product Name
+- Category
+- Quantity
+- Sales
+- Profit
 
-Order ID
+## Project Steps
+1. Collected the sales dataset.
+2. Cleaned data using Excel.
+3. Stored data in MySQL.
+4. Used SQL queries for data analysis.
+5. Created an interactive dashboard in Power BI.
+6. Analyzed sales and profit performance.
 
-Order Date
+## Dashboard Features
+- Total Sales
+- Total Profit
+- Total Products
+- Total Quantity Sold
+- Top 10 Selling Products
+- Category-Wise Sales
+- Product-Wise Profit
+- Sales Performance Charts
 
-Product ID
+## Key Learnings
+- Data Cleaning using Excel.
+- SQL Queries and Data Analysis.
+- MySQL Database Management.
+- Power BI Dashboard Development.
+- Data Visualization.
 
-Product Name
+## Conclusion
+This project provides useful insights into product sales, profit, and business performance. It helps identify top-selling products and supports better business decisions.
 
-Category
-
-Quantity
-
-Sales
-
-Profit
-
-Project Steps
-
-Collected the sales dataset.
-
-Cleaned the data using Excel.
-
-Stored the data in MySQL.
-
-Used SQL queries to analyze sales and profit.
-
-Created an interactive dashboard using Power BI.
-
-Analyzed the results and found useful business insights.
-
-Dashboard Features
-
-Total Sales
-
-Total Profit
-
-Total Products
-
-Total Quantity Sold
-
-Top 10 Selling Products
-
-Category-Wise Sales
-
-Product-Wise Profit
-
-Sales Performance Charts
-
-Key Learning
-
-Data Cleaning using Excel.
-
-SQL Queries and Data Analysis.
-
-MySQL Database Management.
-
-Power BI Dashboard Creation.
-
-Data Visualization and Business Analysis.
-
-Conclusion
-
-This project helps to understand product sales and business performance. It provides useful insights about top-selling products, profit, and sales trends to support better business decisions.
